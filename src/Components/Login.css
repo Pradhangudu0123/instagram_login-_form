@@ -1,0 +1,92 @@
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image:url("https://tse4.mm.bing.net/th/id/OIP.J2jcTSEY5hJjhQmd9YV0VwHaE1?pid=Api&P=0&h=180");
+}
+
+.dark {
+  background: #121212;
+}
+
+.login-box {
+  width: 350px;
+  background: rgba(190, 200, 207, 0.774);
+  padding: 40px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.dark .login-box {
+  background: #1e1e1e;
+  color: white;
+}
+
+.logo {
+  font-family: cursive;
+  margin-bottom: 20px;
+}
+
+.input-group {
+  position: relative;
+  margin-bottom: 15px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 10px;
+  outline: none;
+}
+
+.input-group label {
+  position: absolute;
+  left: 10px;
+  top: 10px;
+  font-size: 12px;
+  color: gray;
+  pointer-events: none;
+}
+
+.input-group span {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 10px;
+  background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af);
+  border: none;
+  color: white;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+.or {
+  margin: 15px 0;
+  color: gray;
+}
+
+.fb-btn {
+  background: none;
+  border: none;
+  color: #385185;
+  font-weight: bold;
+}
+
+.forgot {
+  font-size: 12px;
+  margin-top: 10px;
+}
+
+.signup-box {
+  /* margin-top: 15px; */
+border: none;
+box-shadow:none;
+  background: none;
+  margin: 15px;
+}
